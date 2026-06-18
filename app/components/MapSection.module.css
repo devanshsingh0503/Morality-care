@@ -1,0 +1,26 @@
+.section {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: #fff;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.mapFrame {
+  width: 100%;
+  height: 450px;
+  border: none;
+  filter: grayscale(0.1) contrast(1.02);
+  transition: filter 0.3s ease;
+}
+
+.mapFrame:hover {
+  filter: none;
+}
+
+@media (max-width: 768px) {
+  .mapFrame {
+    height: 350px;
+  }
+}

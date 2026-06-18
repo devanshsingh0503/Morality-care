@@ -1,0 +1,251 @@
+.section {
+  width: 100%;
+  padding: 0 40px 90px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 580px;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(49, 0, 111, 0.15);
+}
+
+/* ── Left Side: Form ── */
+.formCol {
+  background: #31006f; /* Brand primary purple */
+  padding: 60px 80px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.formTitle {
+  font-size: clamp(28px, 3.5vw, 40px);
+  font-weight: 850;
+  line-height: 1.15;
+  margin: 0 0 32px;
+  letter-spacing: -0.5px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #fff;
+  opacity: 0.95;
+}
+
+.input,
+.select {
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 24px;
+  border: 1px solid #fff;
+  background: #fff;
+  color: #333;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23333333' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+.input:focus,
+.select:focus {
+  border-color: #f47920;
+}
+
+.submitBtn {
+  align-self: flex-start;
+  background: #f47920; /* Brand secondary orange */
+  color: #fff;
+  font-weight: 800;
+  font-size: 15px;
+  padding: 14px 36px;
+  border-radius: 24px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 4px 15px rgba(244, 121, 32, 0.3);
+  transition: all 0.3s ease;
+}
+
+.submitBtn:hover {
+  background: #d9620e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(244, 121, 32, 0.45);
+}
+
+/* ── Right Side: Impact ── */
+.impactCol {
+  background: linear-gradient(135deg, rgba(244, 121, 32, 0.94), rgba(217, 98, 14, 0.94)), url('/images/impact-bg.png') center/cover no-repeat;
+  padding: 60px 80px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 6px 16px;
+  border-radius: 12px;
+  letter-spacing: 0.1em;
+  margin-bottom: 24px;
+}
+
+.heading {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 850;
+  line-height: 1.15;
+  margin: 0 0 24px;
+  letter-spacing: -0.5px;
+}
+
+.para {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 32px;
+  opacity: 0.95;
+}
+
+.contactBtn {
+  background: #31006f; /* Brand primary purple */
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 15px 36px;
+  border-radius: 25px;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 15px rgba(49, 0, 111, 0.3);
+  transition: all 0.3s ease;
+}
+
+.contactBtn:hover {
+  background: #200b43;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(49, 0, 111, 0.45);
+}
+
+/* ── NDIS Badge ── */
+.ndisBadge {
+  position: absolute;
+  bottom: 40px;
+  right: 60px;
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  background: #31006f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transform: rotate(-10deg);
+}
+
+.ndisBadgeInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.ndisBadgeSub {
+  font-size: 10px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ndisBadgeMain {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .section {
+    padding: 0 24px 60px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+  
+  .formCol,
+  .impactCol {
+    padding: 60px 40px;
+  }
+  
+  .ndisBadge {
+    bottom: 30px;
+    right: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 0 16px 40px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .formCol,
+  .impactCol {
+    padding: 40px 20px;
+  }
+  
+  .formTitle {
+    margin-bottom: 24px;
+  }
+  
+  .ndisBadge {
+    position: static;
+    margin-top: 40px;
+    align-self: center;
+    transform: none;
+  }
+}

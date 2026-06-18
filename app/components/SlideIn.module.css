@@ -1,0 +1,37 @@
+/* ============================================================
+   SlideIn.module.css — Intersection-Observer driven slide-in
+   ============================================================ */
+
+.slideWrap {
+  --slide-duration: 0.65s;
+  --slide-delay: 0s;
+  --slide-distance: 48px;
+
+  /* hidden initial state */
+  opacity: 0;
+  transition:
+    opacity var(--slide-duration) cubic-bezier(0.22, 0.61, 0.36, 1) var(--slide-delay),
+    transform var(--slide-duration) cubic-bezier(0.22, 0.61, 0.36, 1) var(--slide-delay);
+  will-change: opacity, transform;
+}
+
+/* Direction variants */
+.fromBottom { transform: translateY(var(--slide-distance)); }
+.fromTop    { transform: translateY(calc(-1 * var(--slide-distance))); }
+.fromLeft   { transform: translateX(calc(-1 * var(--slide-distance))); }
+.fromRight  { transform: translateX(var(--slide-distance)); }
+
+/* Triggered state */
+.visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .slideWrap {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}

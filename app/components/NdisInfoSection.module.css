@@ -1,0 +1,146 @@
+.infoSection {
+  --navy: #163b78;
+  --green: #078600;
+  --text: #252532;
+  background: #fff;
+  color: var(--text);
+  font-family: "Poppins", "Outfit", Arial, sans-serif;
+  padding: 30px 7.5vw 70px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.92fr) minmax(420px, 1.28fr);
+  gap: 30px;
+  align-items: center;
+  max-width: 1620px;
+  margin: 0 auto 74px;
+}
+
+.row:nth-of-type(even) {
+  grid-template-columns: minmax(420px, 1.28fr) minmax(300px, 0.92fr);
+}
+
+.firstRow {
+  align-items: start;
+}
+
+.lastRow {
+  margin-bottom: 0;
+}
+
+.imageFrame {
+  border: 1px solid #c7d0e1;
+  padding: 8px;
+  background: #fff;
+  width: 100%;
+}
+
+.imageFrame img {
+  display: block;
+  width: 100%;
+  height: 424px;
+  object-fit: cover;
+}
+
+.firstRow .imageFrame img {
+  height: 640px;
+}
+
+.lastRow .imageFrame img {
+  height: 520px;
+}
+
+.copy {
+  padding: 8px 0;
+}
+
+.copy h2,
+.copy h3 {
+  color: var(--navy);
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.08;
+  margin: 0 0 22px;
+}
+
+.copy h2 {
+  font-size: clamp(38px, 3vw, 52px);
+}
+
+.copy h3 {
+  font-size: clamp(32px, 2.4vw, 44px);
+  margin-top: 18px;
+}
+
+.copy p {
+  font-size: clamp(18px, 1.25vw, 24px);
+  line-height: 1.38;
+  margin: 0 0 28px;
+}
+
+.copy strong {
+  color: var(--green);
+  font-weight: 800;
+}
+
+@media (max-width: 1100px) {
+  .infoSection {
+    padding: 28px 24px 58px;
+  }
+
+  .row,
+  .row:nth-of-type(even) {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 54px;
+  }
+
+  .row:nth-of-type(even) .imageFrame {
+    order: -1;
+  }
+
+  .imageFrame img,
+  .firstRow .imageFrame img,
+  .lastRow .imageFrame img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 640px) {
+  .infoSection {
+    padding: 22px 16px 46px;
+  }
+
+  .row,
+  .row:nth-of-type(even) {
+    gap: 22px;
+    margin-bottom: 42px;
+  }
+
+  .imageFrame {
+    padding: 6px;
+  }
+
+  .imageFrame img,
+  .firstRow .imageFrame img,
+  .lastRow .imageFrame img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .copy h2 {
+    font-size: 31px;
+  }
+
+  .copy h3 {
+    font-size: 29px;
+    margin-top: 14px;
+  }
+
+  .copy p {
+    font-size: 18px;
+    line-height: 1.45;
+    margin-bottom: 22px;
+  }
+}

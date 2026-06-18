@@ -1,0 +1,176 @@
+/* Original page styles are loaded from the migrated WordPress assets. */
+
+/* Hide the original WP/Elementor hero sections — replaced by custom HeroSection component */
+.elementor-element.elementor-element-a556a84,
+.elementor-element.elementor-element-ccad564,
+.elementor-element.elementor-element-69f6fd6 {
+  display: none !important;
+}
+
+/* Make the fixed donate button orange */
+.elementor-element.elementor-element-61f456b1 .elementor-button,
+.btn_donate .elementor-button {
+    background-color: #f47920 !important;
+}
+
+.elementor-element.elementor-element-61f456b1 .elementor-button:hover,
+.btn_donate .elementor-button:hover {
+    background-color: #d9620e !important;
+}
+
+/* Hide the navigation menu in the header */
+header .elementor-widget-nav-menu,
+header .elementor-element-b257f37 {
+    display: none !important;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+@media (max-width: 767px) {
+    .elementor-10 .elementor-element.elementor-element-a556a84,
+    .elementor-10 .elementor-element.elementor-element-ccad564,
+    .elementor-10 .elementor-element.elementor-element-69f6fd6 {
+        --flex-direction: column !important;
+        --container-widget-width: 100% !important;
+        --container-widget-height: initial !important;
+        --container-widget-flex-grow: 0 !important;
+        --container-widget-align-self: initial !important;
+        min-height: auto !important;
+        overflow: hidden !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-ab10943,
+    .elementor-10 .elementor-element.elementor-element-4ac5630,
+    .elementor-10 .elementor-element.elementor-element-cbce65f {
+        --width: 100% !important;
+        --min-height: 300px !important;
+        min-height: 300px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-basis: 100% !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-fd1e6fe,
+    .elementor-10 .elementor-element.elementor-element-a18d304,
+    .elementor-10 .elementor-element.elementor-element-8cc2345 {
+        --width: 100% !important;
+        --justify-content: center !important;
+        --align-items: center !important;
+        --padding-top: 48px !important;
+        --padding-bottom: 48px !important;
+        --padding-left: 22px !important;
+        --padding-right: 22px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-height: 340px !important;
+        text-align: center !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-d563764,
+    .elementor-10 .elementor-element.elementor-element-bd09a4a,
+    .elementor-10 .elementor-element.elementor-element-6859545 {
+        --container-widget-width: 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        text-align: center !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-d563764 .elementor-heading-title,
+    .elementor-10 .elementor-element.elementor-element-bd09a4a .elementor-heading-title,
+    .elementor-10 .elementor-element.elementor-element-6859545 .elementor-heading-title {
+        font-size: clamp(38px, 10vw, 52px) !important;
+        line-height: .96em !important;
+        letter-spacing: 0 !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-6ea3e3c {
+        display: none !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-6ea3e3c .elementor-button,
+    .elementor-10 .elementor-element.elementor-element-1e74407 .elementor-button,
+    .elementor-10 .elementor-element.elementor-element-61f456b1 .elementor-button {
+        white-space: nowrap !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-f7e4d10 {
+        --width: 210px !important;
+        --min-height: 210px !important;
+        width: 210px !important;
+        min-height: 210px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-5c3b287 img,
+    .elementor-10 .elementor-element.elementor-element-14ce1f0 img {
+        width: 210px !important;
+        height: 210px !important;
+    }
+
+    .elementor-18090 .elementor-element.elementor-element-61f456b1 {
+        right: 16px !important;
+        bottom: 24px !important;
+        z-index: 9 !important;
+        max-width: calc(100vw - 32px) !important;
+    }
+
+    .elementor-18090 .elementor-element.elementor-element-61f456b1 .elementor-button,
+    .btn_donate .elementor-button {
+        font-size: 18px !important;
+        line-height: 1.15 !important;
+        padding: 18px 34px !important;
+    }
+}
+
+@media (max-width: 420px) {
+    .elementor-10 .elementor-element.elementor-element-ab10943,
+    .elementor-10 .elementor-element.elementor-element-4ac5630,
+    .elementor-10 .elementor-element.elementor-element-cbce65f {
+        --min-height: 260px !important;
+        min-height: 260px !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-fd1e6fe,
+    .elementor-10 .elementor-element.elementor-element-a18d304,
+    .elementor-10 .elementor-element.elementor-element-8cc2345 {
+        min-height: 310px !important;
+        --padding-top: 42px !important;
+        --padding-bottom: 42px !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-d563764 .elementor-heading-title,
+    .elementor-10 .elementor-element.elementor-element-bd09a4a .elementor-heading-title,
+    .elementor-10 .elementor-element.elementor-element-6859545 .elementor-heading-title {
+        font-size: clamp(34px, 11vw, 46px) !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-f7e4d10 {
+        --width: 170px !important;
+        --min-height: 170px !important;
+        width: 170px !important;
+        min-height: 170px !important;
+    }
+
+    .elementor-10 .elementor-element.elementor-element-5c3b287 img,
+    .elementor-10 .elementor-element.elementor-element-14ce1f0 img {
+        width: 170px !important;
+        height: 170px !important;
+    }
+
+    .elementor-18090 .elementor-element.elementor-element-61f456b1 {
+        right: 12px !important;
+        bottom: 18px !important;
+    }
+
+    .elementor-18090 .elementor-element.elementor-element-61f456b1 .elementor-button,
+    .btn_donate .elementor-button {
+        font-size: 16px !important;
+        padding: 15px 26px !important;
+    }
+}
+
